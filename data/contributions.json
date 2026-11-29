@@ -1,12 +1,12 @@
 {
   "username": "Adii0906",
-  "generated_at": "2026-11-28T11:40:09Z",
+  "generated_at": "2026-11-29T11:51:58Z",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
-  "total_contributions": 484,
-  "active_days": 157,
+  "total_contributions": 482,
+  "active_days": 155,
   "avg_per_active_day": 3.1,
   "current_streak": {
     "length": 3,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-11",
-      "total": 2
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -77,34 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 1
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 1
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1560,6 +1532,10 @@
     {
       "date": "2026-11-28",
       "count": 2
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
     }
   ]
 }
